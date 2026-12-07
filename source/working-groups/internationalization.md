@@ -28,7 +28,6 @@ Where: [Zoom](https://queensu.zoom.us/j/96669188167?pwd=xZLuTyagZtrNeOKeSGemLahA
 What: [Meeting notes](https://docs.google.com/document/d/1GnVEqMwM5Uk-82dVWf8BBZ3MgkjCQKy2WuhicrGbRk0/edit?usp=sharing)
 
 ### Upcoming meetings
-- December 4, 2026
 - January 1, 2027 - CANCELLED, happy new year!
 - February 5, 2027
 - March 4, 2027
@@ -37,5 +36,6 @@ What: [Meeting notes](https://docs.google.com/document/d/1GnVEqMwM5Uk-82dVWf8BBZ
 - June 4, 2027
 
 ### Previous meetings
+- December 4, 2026 - see the [recording](https://drive.google.com/file/d/1JyxzYql5xJfrdXP-Oy3qQIzOQ6usBjqM/view?usp=sharing) and [slides](https://docs.google.com/presentation/d/1aD0QaPm3TGsE2KLTmtW-IAUM6bp7_Q00/edit?usp=sharing&ouid=110378089531517830643&rtpof=true&sd=true): showcasing different tools to support multilingualism in repositories, e.g. Weblate, Codeberg, Tolgee, Softcatala, and review PR tagged i18n
 - November 6, 2026 - See the [recording](https://drive.google.com/file/d/1LZolofRGLpr455O1MCzgqAc-qvRy49p-/view?usp=sharing) and [slides](https://docs.google.com/presentation/d/14EZEG7kYneyO4vpN68NN3pFGQlNFkPk9/edit?usp=sharing&ouid=110378089531517830643&rtpof=true&sd=true): inaugural meetings, discussed general administration of the group, some background and context, priorities for the WG, and a short fun activity. 
 - 2026-07-07 Internationalization Working Group – Reborn! See the [slides](https://docs.google.com/presentation/d/1CnbZ7N8_w-MQwdscwo7Qj3ind4V9O9OihFvNG0U3LEk/edit?usp=sharing) and [recording](https://drive.google.com/file/d/1BtwreRlKODDEqSqm6xaIEKhPxEfTL68n/view?usp=drive_link) (start at 31:05).
