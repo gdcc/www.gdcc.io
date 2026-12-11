@@ -6,6 +6,8 @@
 The Global Dataverse Community Consortium (GDCC) invites members of the Dataverse community to join in and help support fundraising initiatives and recruitment for the new Sustainability & Community Working Group.
 The Working Group will serve as a volunteer community group working in close collaboration with the GDCC Steering Committee to advance these goals and help implement priority sustainability initiatives across the Dataverse ecosystem.
 
+Learn more about the [GDCC Sustainability Initiative](../sustainability.md).
+
 ## Purpose of the Working Group 
 
 The Sustainability & Community Growth Working Group will contribute directly to the implementation of the GDCC sustainability initiatives and roadmap by supporting activities that strengthen the long-term sustainability, adoption, and impact of the Dataverse community.

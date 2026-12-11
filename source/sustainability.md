@@ -1,22 +1,26 @@
+---
+orphan: true
+---
+
 # GDCC Sustainability Initiative
-### Building a Sustainable Future for the Global Dataverse Community
+## Building a Sustainable Future for the Global Dataverse Community
 The **Global Dataverse Community Consortium (GDCC)** is leading a community-driven sustainability and fundraising initiative to help ensure that the Dataverse repository ecosystem remains open, reliable, innovative, and community-governed for years to come. 
 Building on the recommendations of *[Finding a Path to Sustainability for the Dataverse Community (2024)](https://doi.org/10.5281/zenodo.13981770)* and priorities highlighted in the [GDCC 2026 Annual Report](https://doi.org/10.5281/zenodo.22116829), the GDCC is moving from assessment and planning to implementation. This next phase focuses on the governance, organizational capacity, resources, and partnerships needed to sustain the Dataverse platform and its global community.
 The **Dataverse Project Sustainability Initiative** has launched, and the Dataverse Project has been selected for the **[7th funding cycle of the Global Sustainability Coalition for Open Science Services (SCOSS)](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/)**. 
 
 Together with SCOSS and community partners, GDCC aims to strengthen the coordination, infrastructure, documentation, training, governance, and support services on which Dataverse relies. 
-### Help Sustain Dataverse: Pledge Today!
+## Help Sustain Dataverse: Pledge Today!
 Organizations that rely on Dataverse, contribute to its development and benefit from its continued success are invited to pledge support. 
 **[Contact us to make a pledge](mailto:dataverse@codata.org)** email [dataverse@codata.org] to request the pledge form and further information.
 Please help spread the word about the Dataverse Sustainability and SCOSS fundraising initiative.
-### Join the GDCC Sustainability & Community Working Group 
+## Join the GDCC Sustainability & Community Working Group 
 [Call for Community Members to Join](https://gdcc.io/working-groups/sustainability-wg.html) 
 
 Help shape the long-term future of the Dataverse ecosystem by joining the new GDCC Sustainability & Community Working Group. [Express your interest](mailto:dataverse@codata.org).
 
 Learn more about [Datavese installations around the world](https://dataverse.org/installations)
 
-### About the Initiative  
+## About the Initiative  
 </details>
 <details markdown="1"> 
 <summary><strong>History & Background</strong></summary>
@@ -105,7 +109,7 @@ Together, these investments aim to help GDCC transition from a largely volunteer
   ### Making a Pledge to Help Sustain Dataverse
 GDCC is seeking pledges from organizations that rely on Dataverse or benefit from its continued success. Pledges will help determine whether the initiative reaches the minimum funding threshold required to begin implementation. Organizations may propose custom amounts aligned with their capacity.
 Potential supporters include universities, research libraries, data repositories, government agencies, research infrastructure organizations, service providers, funders, foundations, and open science partners.
-### How to Pledge
+## How to Pledge
 1. **Express your interest:** Contact GDCC about supporting the initiative.
 2. **Request a pledge form:** Ask for the form and any additional information your organization needs.
 3. **Confirm your pledge:** Discuss a contribution appropriate to your organization's capacity.
