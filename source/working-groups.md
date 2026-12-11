@@ -10,6 +10,7 @@ Everyone is welcome to join our groups. No fee (GDCC or otherwise) is required t
 - [Large Data Support](working-groups/large-data-support)
 - [pyDataverse](https://py.gdcc.io)
 - [Sensitive Data](working-groups/sensitive-data)
+- [Sustainability & Community](working-groups/sustainability-wg)
 
 ## Inactive
 - Computational Workflows
@@ -33,4 +34,5 @@ working-groups/internationalization.md
 working-groups/large-data-support.md
 working-groups/pydataverse.md
 working-groups/sensitive-data.md
+working-groups/sustainability-wg.md
 ```
