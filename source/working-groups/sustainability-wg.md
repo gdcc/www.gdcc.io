@@ -1,4 +1,4 @@
-# Join the GDCC Sustainability & Community Working Group
+# Sustainability & Community Working Group
 ## Help Build a Sustainable Future for the Dataverse Project and the Global Dataverse Community
 
 # Invitation to join 
