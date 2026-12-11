@@ -14,7 +14,7 @@ Organizations that rely on Dataverse, contribute to its development and benefit 
 **[Contact us to make a pledge](mailto:dataverse@codata.org)** email [dataverse@codata.org] to request the pledge form and further information.
 Please help spread the word about the Dataverse Sustainability and SCOSS fundraising initiative.
 ## Join the GDCC Sustainability & Community Working Group 
-[Call for Community Members to Join](https://gdcc.io/working-groups/sustainability-wg.html) 
+[Call for Community Members to Join](working-groups/sustainability.md) 
 
 Help shape the long-term future of the Dataverse ecosystem by joining the new GDCC Sustainability & Community Working Group. [Express your interest](mailto:dataverse@codata.org).
 
