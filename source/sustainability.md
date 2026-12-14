@@ -11,7 +11,7 @@ The **Dataverse Project Sustainability Initiative** has launched, and the Datave
 Together with SCOSS and community partners, GDCC aims to strengthen the coordination, infrastructure, documentation, training, governance, and support services on which Dataverse relies. 
 ## Help Sustain Dataverse: Pledge Today!
 Organizations that rely on Dataverse, contribute to its development and benefit from its continued success are invited to pledge support. 
-**[Contact us to make a pledge] to request the pledge form and further information.
+**[Contact us to make a pledge](mailto:dataverse@codata.org)** or to request the pledge form and further information.
 Please help spread the word about the Dataverse Sustainability and SCOSS fundraising initiative.
 ## Join the GDCC Sustainability & Community Working Group 
 [Call for Community Members to Join](working-groups/sustainability.md) 
