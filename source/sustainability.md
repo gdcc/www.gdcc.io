@@ -13,6 +13,12 @@ Together with SCOSS and community partners, GDCC aims to strengthen the coordina
 Organizations that rely on Dataverse, contribute to its development and benefit from its continued success are invited to pledge support. 
 **[Contact us to make a pledge](mailto:dataverse@codata.org)** or to request the pledge form and further information.
 Please help spread the word about the Dataverse Sustainability and SCOSS fundraising initiative.
+
+![SCOSS Infrastructure Logo](./source/_static/SCOSS.png)
+
+
+
+
 ## Join the GDCC Sustainability & Community Working Group 
 [Call for Community Members to Join](working-groups/sustainability.md) 
 
