@@ -14,7 +14,7 @@ Organizations that rely on Dataverse, contribute to its development and benefit 
 **[Contact us to make a pledge](mailto:dataverse@codata.org)** or to request the pledge form and further information.
 Please help spread the word about the Dataverse Sustainability and SCOSS fundraising initiative.
 
-![SCOSS Infrastructure Logo](./source/_static/_images/SCOSS-endorsement.png)
+![SCOSS Infrastructure Logo](_static/_images/SCOSS-endorsement.png)
 
 
 
