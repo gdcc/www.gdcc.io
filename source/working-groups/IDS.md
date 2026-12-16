@@ -78,7 +78,7 @@ Encouraging engagement across diverse community groups.
 
 **Charter details:**
 
-_Decision-Making_
+_Decision-Making_<br />
 The Working Group will strive to reach decisions through discussion and consensus. Recommendations may be documented along with differing perspectives.
 
 **Meetings:**
