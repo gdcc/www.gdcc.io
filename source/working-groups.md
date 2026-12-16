@@ -6,7 +6,7 @@ Everyone is welcome to join our groups. No fee (GDCC or otherwise) is required t
 - [Containerization](https://ct.gdcc.io)
 - [Documentation](working-groups/documentation)
 - [Geospatial](working-groups/geospatial)
-- [Indigenous Data Sovereignty Working Group](working-groups/IDS)
+- [Indigenous Data Sovereignty Working Group](working-groups/ids)
 - [Internationalization](working-groups/internationalization)
 - [Large Data Support](working-groups/large-data-support)
 - [pyDataverse](https://py.gdcc.io)
